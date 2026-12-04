@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/thriveni2945/LeetCode/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/thriveni2945/LeetCode/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/thriveni2945/LeetCode/tree/master/0409-longest-palindrome) |
+| [0420-strong-password-checker](https://github.com/thriveni2945/LeetCode/tree/master/0420-strong-password-checker) |
 | [0435-non-overlapping-intervals](https://github.com/thriveni2945/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/thriveni2945/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/thriveni2945/LeetCode/tree/master/0561-array-partition) |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/thriveni2945/LeetCode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/thriveni2945/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/thriveni2945/LeetCode/tree/master/0415-add-strings) |
+| [0420-strong-password-checker](https://github.com/thriveni2945/LeetCode/tree/master/0420-strong-password-checker) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/thriveni2945/LeetCode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/thriveni2945/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0433-minimum-genetic-mutation](https://github.com/thriveni2945/LeetCode/tree/master/0433-minimum-genetic-mutation) |
@@ -591,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/thriveni2945/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/thriveni2945/LeetCode/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/thriveni2945/LeetCode/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/thriveni2945/LeetCode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/thriveni2945/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/thriveni2945/LeetCode/tree/master/0506-relative-ranks) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/thriveni2945/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
